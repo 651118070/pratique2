@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="./assets/css/output.css">
+</head>
+
+<body>
+  <main class="bg-background">
+    <section class="grid lg:grid-cols-[250px_1fr] min-h-screen">
+      <aside class="border p-5 text-neutral-800  shadow-neutral-200 hidden lg:flex shadow border-none gap-2  flex-col ">
+        <div class="flex  border-b pb-2">
+
+          <img src="./assets/images/logo.svg" alt="logo">
+        </div>
+        <div class="flex-1 max-md:mt-15 text-neutral-500  space-y-1  ">
+          <div class="flex flex-col justify-between h-full py-2">
+            <div>
+              <div
+                class="bg-white flex justify-between   border-neutral-300 p-1 items-center rounded-lg shadow shadow-neutral-200 ">
+                <div class="flex space-x-2 items-center">
+                  <img src="./assets/images/icon-bed.svg" class="w-4" alt="house">
+                  <span class="text-[12px] font-bold">Your Stay</span>
+                </div>
+                <span
+                  class="flex h-3 p-2 text-[12px] w-3 items-center justify-center rounded-full bg-terracotta-700 text-white">
+                  1
+                </span>
+              </div>
+
+              <div class="flex space-x-2 items-center p-1.25">
+                <img src="./assets/images/icon-house.svg" class="w-4" alt="house">
+                <span class="text-[12px]">The house</span>
+              </div>
+              <div class="flex space-x-2 items-center p-1.25">
+                <img src="./assets/images/icon-pin.svg" class="w-4" alt="location">
+                <span class="text-[12px]">Around Town</span>
+              </div>
+              <div class="flex space-x-2 items-center p-1.25">
+                <img src="./assets/images/icon-breakfast-outline.svg" class="w-4" alt="breakfast">
+                <span class="text-[12px]">BreakFast</span>
+              </div>
+              <div class="flex space-x-2 items-center p-1.25">
+                <img src="./assets/images/icon-mail.svg" class="w-4" alt="messages">
+                <span class="text-[12px]">Messages</span>
+              </div>
+            </div>
+            <div class="mt-auto bg-sun-300 text-neutral-800 text-[12px] p-3 rounded-2xl overflow-hidden">
+              <div class="flex flex-col space-y-1">
+                <div class="flex justify-between relative">
+                  <span class="font-fruances">TODAY IN CASSIS</span>
+                  <img class="absolute w-15 -right-7 -top-6" src="./assets/images/icon-weather.svg" alt="sun">
+                </div>
+                <span class="text-3xl font-bold font-fruances">27 deg</span>
+                <span class="font-fruances">Sunny - light breeze</span>
+
+              </div>
+            </div>
+          </div>
+
+
+        </div>
+        <div class="border-t border-dashed text-neutral-500  text-[12px] pt-2  flex flex-col gap-2">
+          <span>EST. 1987</span>
+          <span>MAISON SOLEIL . 12 RUE DES <br> OLIVIERS . CASSIS</span>
+          <span>&copy; 2026 MAISON HOTEL</span>
+        </div>
+      </aside>
+      <aside class="p-4 border-b border-b-neutral-300 lg:hidden  top-0  ">
+        <div class="flex justify-between bg-background sticky z-100">
+
+          <div class="block lg:hidden z-60">
+            <img src="./assets/images/logo.svg" alt="logo">
+
+          </div>
+          <div class="menu block lg:hidden z-60">
+            <img src="./assets/images/icon-menu.svg" alt="menu" class="menu-open">
+            <img src="./assets/images/icon-close.svg" alt="close" class="menu-close border p-2 rounded-lg">
+          </div>
+
+        </div>
+        <div
+          class="navbar bg-background p-5 scroll inset-0  fixed z-50 space-y-6 w-full h-screen bg-bold flex flex-col  transform -translate-y-full transition-transform duration-300">
+          <div class="flex-1 mt-15 text-neutral-500  space-y-1  ">
+            <div class="flex flex-col gap-15 justify-between h-screen py-2">
+              <div class="flex flex-col gap-5">
+                <div
+                  class="bg-white flex justify-between   border-neutral-300 p-1 items-center rounded-lg shadow shadow-neutral-200 ">
+                  <div class="flex space-x-2 items-center">
+                    <img src="./assets/images/icon-bed.svg" class="w-4" alt="house">
+                    <span class="text-[12px] font-bold">Your Stay</span>
+                  </div>
+                  <span
+                    class="flex h-3 p-2 text-[12px] w-3 items-center justify-center rounded-full bg-terracotta-700 text-white">
+                    1
+                  </span>
+                </div>
+
+                <div class="flex space-x-2 items-center p-1.25">
+                  <img src="./assets/images/icon-house.svg" class="w-4" alt="house">
+                  <span class="text-[12px]">The house</span>
+                </div>
+                <div class="flex space-x-2 items-center p-1.25">
+                  <img src="./assets/images/icon-pin.svg" class="w-4" alt="location">
+                  <span class="text-[12px]">Around Town</span>
+                </div>
+                <div class="flex space-x-2 items-center p-1.25">
+                  <img src="./assets/images/icon-breakfast-outline.svg" class="w-4" alt="breakfast">
+                  <span class="text-[12px]">BreakFast</span>
+                </div>
+                <div class="flex space-x-2 items-center p-1.25">
+                  <img src="./assets/images/icon-mail.svg" class="w-4" alt="messages">
+                  <span class="text-[12px]">Messages</span>
+                </div>
+              </div>
+              <div class="justify-self-end bg-sun-300 text-neutral-800 text-[12px] p-3 rounded-2xl overflow-hidden">
+                <div class="flex flex-col space-y-1">
+                  <div class="flex justify-between relative">
+                    <span class="font-fruances">TODAY IN CASSIS</span>
+                    <img class="absolute w-15 -right-7 -top-6" src="./assets/images/icon-weather.svg" alt="sun">
+                  </div>
+                  <span class="text-3xl font-bold font-fruances">27 deg</span>
+                  <span class="font-fruances">Sunny - light breeze</span>
+
+                </div>
+              </div>
+            </div>
+
+
+          </div>
+          <div class="border-t border-dashed text-neutral-500  text-[12px] pt-2  flex flex-col gap-2">
+            <span>EST. 1987</span>
+            <span>MAISON SOLEIL . 12 RUE DES <br> OLIVIERS . CASSIS</span>
+            <span>&copy; 2026 MAISON HOTEL</span>
+          </div>
+        </div>
+
+
+      </aside>
+      <div class="grid p-5 gap-5">
+        <header class="max-md:mb-5">
+          <span class="text-neutral-500 text-[12px]">BOOKING . CONFIRMED</span>
+          <div class="flex justify-between max-md:flex-col gap-3  ">
+            <h1 class="font-fruances text-4xl">Bienvenue, <span class="text-terracotta-700 italic">Lucia.</span></h1>
+            <div class="flex gap-3">
+              <button class="btn hover:bg-neutral-200 transition duration-300">Print receipt</button>
+              <button class="btn bg-black hover:bg-neutral-400 transition duration-300 hover:text-black  text-white">Add
+                to calendar</button>
+            </div>
+          </div>
+        </header>
+        <div class="relative ">
+          <div class="grid group max-md:gap-4  md:grid-cols-2 relative justify-items-center ">
+            <div class="bg-white rounded-lg shadow-lg z-10 transition-all duration-700 ease-in-out
+        lg:group-hover:rotate-z-5
+       
+         lg:group-hover:-translate-x-20
+     
+         shadow-neutral-200 -rotate-z-1  p-5 w-80 h-full space-y-3 justify-self-end ">
+              <div class="p-2 border-b border-dashed text-[12px] text-neutral-500">
+                <div class="flex justify-between ">
+                  <span>RECEIPT</span>
+                  <div class="flex flex-col space-y-0.5">
+                    <span>No Ms-2026</span>
+                    <span class="self-end">0421 - AH</span>
+                  </div>
+                </div>
+                <span class="font-bold text-black text-lg font-fruances">Your stay</span>
+              </div>
+              <div class="flex justify-evenly text-[12px] text-neutral-500">
+                <span>CHECK IN</span>
+                <span>CHECK OUT</span>
+              </div>
+              <div class="flex justify-evenly gap-4 p-2 border-b border-dashed">
+                <div class="flex flex-col items-center">
+                  <h2 class="text-xl font-fruances">25 Apr</h2>
+                  <span class="text-[12px] text-neutral-600">Saturday . 15:00</span>
+                </div>
+                <div class="flex flex-col items-center">
+                  <h2 class="text-xl font-fruances">29 Apr</h2>
+                  <span class="text-[12px] text-neutral-600">Wednesday . 11:00</span>
+                </div>
+              </div>
+              <table class="text-[12px] border-b w-full">
+                <tbody>
+                  <tr>
+                    <td class="py-2">Room. La Garrigue × 4 nights</td>
+                    <td class="py-2 text-right font-fruances">R 620.00</td>
+                  </tr>
+
+                  <tr>
+                    <td class="py-2">Breakfast × 2 guests</td>
+                    <td class="py-2 text-right font-fruances">R 06.00</td>
+                  </tr>
+
+                  <tr>
+                    <td class="py-2 text-[10px]">Tourist tax</td>
+                    <td class="py-2 text-right font-fruances">R 14.40</td>
+                  </tr>
+
+                  <tr class="border-t border-dashed">
+                    <td class="py-3 uppercase">Total paid</td>
+                    <td class="py-3 text-right text-xl font-bold font-fruances">
+                      R 730.40
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+              <div class="flex justify-between">
+                <span class="text-[12px]">PAID . WISE . GDP</span>
+                <img src="./assets/images/icon-barcode.svg" alt="barcode">
+              </div>
+            </div>
+            <div class="rounded-lg max-md:-order-1 shadow-lg z-10  transition-all duration-700 ease-in-out
+        lg:group-hover:-rotate-z-10
+         lg:group-hover:translate-x-20
+       
+          shadow-terracotta-400
+         w-80 h-full p-5
+         rotate-z-7
+         justify-self-start
+         flex flex-col
+         justify-between
+         bg-linear-to-r
+         from-terracotta-700 to-terracotta-500">
+
+              <div class="flex justify-between border-t border-dashed border-neutral-100 pt-2">
+                <span class="text-[10px] text-neutral-0">WELCOME CARD</span>
+                <img src="./assets/images/icon-sun.svg" alt="sun">
+              </div>
+
+              <div>
+                <h2 class="text-sun-300 italic space-y-7">
+                  A note from your host,<br>
+                  <span class="text-4xl italic text-neutral-200">Margaux.</span>
+                </h2>
+
+                <p class="text-[12px] text-neutral-0">
+                  We're so glad you're coming. The shutters will be open,
+                  the lemonade cold, and the cat—Poivre—pretending not to
+                  notice you.
+                </p>
+              </div>
+
+
+              <div class="text-[12px] text-neutral-0">
+                <span>ROOM</span>
+                <h3 class="font-fruances text-base">La Garrigue</h3>
+              </div>
+            </div>
+          </div>
+          <div class='absolute top-[30vh] left-[55vh] max-lg:hidden  z-0'>
+            <img src="./assets/images/illustration-sun.svg" alt="sun">
+          </div>
+        </div>
+        <div class="flex justify-center items-center gap-2 text-[10px] font-fruances">
+          <img src="./assets/images/icon-sparkle.svg" alt="sparkle" class="w-3">
+          <span>HOVER TO FAN</span>
+          <img src="./assets/images/icon-sparkle.svg" alt="sparkle" class="w-3">
+        </div>
+        <div class="grid md:grid-cols-3 gap-3">
+          <div class="bg-white shadow text-[12px] rounded-xl p-4 flex flex-col gap-3">
+            <div class="flex justify-between items-center font-bold  font-dm-mono">
+              <div class="flex gap-2  items-center ">
+                <img class="bg-terracotta-600 rounded-lg p-1" src="./assets/images/icon-key.svg" alt="key">
+                <span class="text-terracotta-600">Arrival</span>
+              </div>
+              <span class="text-terracotta-600">01</span>
+            </div>
+            <div class="flex flex-col space-y-1">
+              <h2 class="font-bold font-fruances text-lg">Check-in from 15:00</h2>
+              <span>Sat,25 April</span>
+            </div>
+            <p>
+              Ring the brass bell by the blue door. If we're at the market, the keys is in the terracotta pot by the
+              olive tree.
+            </p>
+          </div>
+          <div class="bg-white shadow text-[12px] rounded-xl p-4 flex flex-col gap-3">
+            <div class="flex justify-between items-center font-bold  font-dm-mono">
+              <div class="flex gap-2  items-center ">
+                <img class="bg-blue-500 rounded-lg p-1" src="./assets/images/icon-wifi.svg" alt="kwifi">
+                <span class="text-terracotta-600">Wifi</span>
+              </div>
+              <span class="text-terracotta-600">02</span>
+            </div>
+            <div class="flex flex-col space-y-1">
+              <h2 class="font-bold font-fruances text-lg">Le Soleil . Guest</h2>
+              <span>Password below</span>
+            </div>
+            <div class="bg-neutral-200 rounded-lg px-2 py-1 flex justify-between">
+              <span class="text-neutral-0">NETWORK</span>
+              <span>Le Soleil . Guest</span>
+            </div>
+            <div class="bg-neutral-200 rounded-lg px-2 py-1 flex justify-between">
+              <span class="text-neutral-0">PASSWORD</span>
+              <div class="space-x-1">
+                <span>soleil-2026 </span>
+                <span
+                  class="rounded-xl px-2  border border-neutral-100 transition-all duration-500 hover:text-white hover:bg-sun-200">COPY</span>
+              </div>
+            </div>
+          </div>
+          <div class="bg-white shadow text-[12px] rounded-xl p-4 flex flex-col gap-3">
+            <div class="flex justify-between items-center font-bold  font-dm-mono">
+              <div class="flex gap-2  items-center ">
+                <img class="bg-rose-500 rounded-lg p-1" src="./assets/images/icon-breakfast.svg" alt="breakfast">
+                <span class="text-rose-500">Breakfast</span>
+              </div>
+              <span class="text-rose-500">03</span>
+            </div>
+            <div class="flex flex-col space-y-1">
+              <h2 class="font-bold font-fruances text-lg">Served 8 - 10:30</h2>
+              <span>On the terrace</span>
+            </div>
+            <p>
+              Fresh figs,Marseille honey, pain au levain and espresso. Gluten-free option? Leave a note the night
+              before.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="./assets/js/index.js"></script>
+</body>
+
+</html>
